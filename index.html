@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- Básico -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TÍTULO (SEO LOCAL FUERTE) -->
+    <title>
+      Savour Every Moment | Restaurante en San Miguel de Tucumán | Menú QR
+    </title>
+
+    <!-- DESCRIPCIÓN -->
+    <meta
+      name="description"
+      content="Savour Every Moment en San Miguel de Tucumán. Consultá nuestro menú digital con código QR, descubrí nuestros platos y disfrutá de una experiencia gastronómica única."
+    />
+
+    <!-- INDEXACIÓN -->
+    <meta name="robots" content="index, follow" />
+
+    <!-- AUTOR -->
+    <meta name="author" content="Savour Every Moment" />
+
+    <!-- KEYWORDS (opcional pero suma contexto) -->
+    <meta
+      name="keywords"
+      content="restaurante en San Miguel de Tucumán, menú digital, carta QR, comida en Tucumán, dónde comer en Tucumán, restaurante con QR Argentina"
+    />
+
+    <!-- CANONICAL -->
+    <link rel="canonical" href="https://tusitio.com/" />
+
+    <!-- GEO SEO (LOCAL) -->
+    <meta name="geo.region" content="AR-T" />
+    <meta name="geo.placename" content="San Miguel de Tucumán" />
+    <meta name="geo.position" content="-26.81601;-65.21051" />
+    <meta name="ICBM" content="-26.81601, -65.21051" />
+
+    <!-- OPEN GRAPH (FACEBOOK / WHATSAPP) -->
+    <meta
+      property="og:title"
+      content="Savour Every Moment | Menú QR en Tucumán"
+    />
+    <meta
+      property="og:description"
+      content="Escaneá el QR y accedé a nuestro menú digital. Restaurante en San Miguel de Tucumán."
+    />
+    <meta property="og:image" content="https://tusitio.com/img/preview.jpg" />
+    <meta property="og:url" content="https://tusitio.com" />
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:locale" content="es_AR" />
+
+    <!-- TWITTER -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Savour Every Moment | Restaurante en Tucumán"
+    />
+    <meta
+      name="twitter:description"
+      content="Menú digital con QR disponible. Mirá la carta desde tu celular."
+    />
+    <meta name="twitter:image" content="https://tusitio.com/img/preview.jpg" />
+
+    <!-- FAVICON -->
+    <link rel="icon" href="img/favicon.ico" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- FUENTES -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- JS -->
+    <script src="script.js" defer></script>
+
+    <!-- SCHEMA SEO COMPLETO (NIVEL PRO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "[Nombre del Restaurante]",
+        "image": "https://tusitio.com/img/restaurante.jpg",
+        "url": "https://tusitio.com",
+        "telephone": "+54 9 XXX XXX XXXX",
+
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "[Dirección exacta]",
+          "addressLocality": "San Miguel de Tucumán",
+          "addressRegion": "Tucumán",
+          "postalCode": "4000",
+          "addressCountry": "AR"
+        },
+
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -26.81601,
+          "longitude": -65.21051
+        },
+
+        "servesCuisine": "[Tipo de comida: parrilla, italiana, etc]",
+        "priceRange": "$$",
+
+        "menu": "https://tusitio.com/menu",
+
+        "acceptsReservations": "True",
+
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "12:00",
+            "closes": "00:00"
+          }
+        ],
+
+        "sameAs": [
+          "https://www.instagram.com/[usuario]",
+          "https://www.facebook.com/[usuario]"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="/" class="logo" id="logo-reload">
+          <img src="img/logo2.png" alt="logo" />
+        </a>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Ubicación</a></li>
+          </ul>
+        </nav>
+
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navegación móvil (fuera del header para el menú hamburguesa) -->
+    <nav class="nav-mobile">
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <img src="img/logo2.png" class="hero-logo" />
+        <p>Restaurante Tucumano con menú digital</p>
+      </section>
+
+      <section id="menu" class="menu-section">
+        <h2 class="menu-title">Nuestro Menú</h2>
+
+        <!-- TABS -->
+        <div class="menu-tabs">
+          <button class="tab active" data-category="all">Todos</button>
+          <button class="tab" data-category="parrilla">Parrilla</button>
+          <button class="tab" data-category="pastas">Pastas</button>
+          <button class="tab" data-category="bebidas">Bebidas</button>
+        </div>
+
+        <div class="menu-grid">
+          <!-- IZQUIERDA -->
+          <div class="menu-items">
+            <div
+              class="menu-item"
+              data-category="parrilla"
+              data-img="img/bifedechorizo.png"
+            >
+              <h3>Bife de Chorizo</h3>
+              <p>Jugoso bife con guarnición</p>
+              <span>$8500</span>
+            </div>
+
+            <div
+              class="menu-item"
+              data-category="parrilla"
+              data-img="img/asadocompleto.png"
+            >
+              <h3>Asado Completo</h3>
+              <p>Ideal para compartir</p>
+              <span>$15000</span>
+            </div>
+
+            <div
+              class="menu-item"
+              data-category="pastas"
+              data-img="img/raviolesricota.png"
+            >
+              <h3>Ravioles</h3>
+              <span>$6200</span>
+            </div>
+
+            <div
+              class="menu-item"
+              data-category="pastas"
+              data-img="img/carbonara.png"
+            >
+              <h3>Carbonara</h3>
+              <span>$5800</span>
+            </div>
+
+            <div
+              class="menu-item"
+              data-category="bebidas"
+              data-img="img/vinomalvec.png"
+            >
+              <h3>Vino Malbec</h3>
+              <span>$4500</span>
+            </div>
+
+            <div
+              class="menu-item"
+              data-category="bebidas"
+              data-img="img/cerveza.png"
+            >
+              <h3>Cerveza</h3>
+              <span>$3500</span>
+            </div>
+          </div>
+
+          <!-- DERECHA -->
+          <div class="menu-preview">
+            <img id="preview-img" src="img/bifedechorizo.png" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-logo">
+            <img src="img/logo2.png" alt="Savour Every Moment" />
+          </div>
+          <p class="footer-copy">© 2026 Savour Every Moment. Todos los derechos reservados.</p>
+          <div class="footer-links">
+            <a href="#menu">Menú</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#ubicacion">Ubicación</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
